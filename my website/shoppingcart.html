@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<HTML lang="en">
+<HEAD>
+   <meta name=“viewport”
+   content=“width=device-width, initial-
+   scale=1.0”>
+  <TITLE> Homepage</TITLE>
+  <link href="style.css" rel="stylesheet" type="text/css">
+ </HEAD>
+ <BODY>
+   <div class="image container"></div>
+      <img class= "banner" src="images/mybanner.jpg" alt="my banner">
+   <div class="navbar">
+    <a href="index.html" class="navbar">Home</a>
+    <a href="about.html"class="navbar">About Us</a>
+    <a href="Contact.html"class="navbar">Contact Us</a>
+    <a href="Product.html" class="navbar">Products</a>
+    <a href="shoppingcart.html" class="navbar">Shopping Cart</a>
+
+   <h2>Products</h2>
+
+<div class="item">
+    <img src="Images/Product1.jpg" alt="Elegant Suit">
+    <span>Elegant Suit</span>
+    <span>£120.00</span>
+    <button onclick="addToCart('Elegant Suit', 120.00)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product2.jpg" alt="Casual Shirt">
+    <span>Casual Shirt</span>
+    <span>£39.99</span>
+    <button onclick="addToCart('Casual Shirt', 39.99)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product3.jpg" alt="Stylish Trousers">
+    <span>Stylish Trousers</span>
+    <span>£59.99</span>
+    <button onclick="addToCart('Stylish Trousers', 59.99)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product4.jpg" alt="Coat Wool Twill Dark Blue">
+    <span>Coat Wool Twill Dark Blue</span>
+    <span>£89.99</span>
+    <button onclick="addToCart('Coat Wool Twill Dark Blue', 89.99)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product5.jpg" alt="Casual Shirt Multi Colour">
+    <span>Casual Shirt Multi Colour</span>
+    <span>£40.00</span>
+    <button onclick="addToCart('Casual Shirt Multi Colour', 40)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product6.jpg" alt="Casual Shirt Dark Grey">
+    <span>Casual Shirt Dark Grey</span>
+    <span>£42.00</span>
+    <button onclick="addToCart('Casual Shirt Dark Grey', 42)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product7.jpg" alt="Casual T-Shirt Black and White">
+    <span>Casual T-Shirt Black and White</span>
+    <span>£30.00</span>
+    <button onclick="addToCart('Casual T-Shirt Black and White', 30)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product8.jpg" alt="Casual T-Shirt Black">
+    <span>Casual T-Shirt Black</span>
+    <span>£30.00</span>
+    <button onclick="addToCart('Casual T-Shirt Black', 30)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product9.jpg" alt="Jumper Beige">
+    <span>Jumper Beige</span>
+    <span>£80.00</span>
+    <button onclick="addToCart('Jumper Beige', 80)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="Images/Product10.jpg" alt="Jeans Faded Blue">
+    <span>Jeans Faded Blue</span>
+    <span>£59.99</span>
+    <button onclick="addToCart('Jeans Faded Blue', 59.99)">Add to Cart</button>
+</div>
+<script>
+
+    let total = 0;
+
+    function addToCart(price) {
+        total = total + price;
+        document.getElementById("totalPrice").innerHTML = total.toFixed(2);
+    }
+</script>
+
+<div class="total">
+    Total: £<span id="totalPrice">0.00</span>
+</div>

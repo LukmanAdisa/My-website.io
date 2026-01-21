@@ -1,0 +1,147 @@
+
+
+.image-container {
+width: 100%;
+}
+.banner {
+    width: 85%;
+    height: 200px;
+}
+
+body {font-family: Arial, sans-serif;
+    background-color: beige;
+}
+h1 {
+    color: #000;
+}
+
+P {
+    color: gray;
+}
+
+.navbar {
+    width: 80%;
+    height: 50px;
+    margin:0 auto ;
+    display: inline-block;
+    text-align:center ;
+    box-align: center;
+}
+
+.navbar a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 24px;
+    padding: 8px;
+    height: 50px;
+    width: 15%;
+    background-color:darkslategray;
+    color: beige;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+
+.image-container1 {
+width: 300%;
+}
+.banner {
+    width: 100%;
+    height: 300px;
+}
+
+/*form styles for contact us*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: beige;
+    margin: 0;
+    padding: 0;
+}
+.form-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.form-group textarea {
+    resize: vertical;
+    height: 150px;
+}
+.form-group button {
+    display: block;
+    background-color: darkslategray;
+    color: beige;
+    border: none;
+    padding: 10px; 
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.form-group button:hover {
+    background-color: #555;
+}
+.cart {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Product container */
+.item {
+    display: flex;                 /* KEY FIX */
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Product image */
+.item img {
+    width: 50px;
+}
+
+/* Product name & price */
+.item span {
+    margin: 0 10px;
+}
+
+/* Button styling */
+.item button {
+    background-color: #5807f9;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.item button:hover {
+    background-color: #5708f7;
+}
+
+/* Total price */
+.total {
+    text-align: right;
+    font-weight: bold;
+    margin-top: 20px;
+}

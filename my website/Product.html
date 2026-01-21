@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+    <div class="image-container">
+        <img class="banner" src="images/mybanner.jpg" alt="my banner">
+    </div>
+
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="product.html">Products</a>
+        <a href="shoppingcart.html">Shopping Cart</a>
+    </div>
+<!-- Slideshow container -->
+<div class="slideshow-container">
+
+    <div class="mySlides fade">
+        <div class="numbertext">1 / 10</div>
+        <img src="Images/Product1.jpg" style="width:50%" alt="Elegant Suit">
+        <div class="text">
+            Elegant Suit<br>
+            <strong>£120.00</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">2 / 10</div>
+        <img src="Images/Product2.jpg" style="width:50%" alt="Casual Shirt">
+        <div class="text">
+            Casual Shirt<br>
+            <strong>£39.99</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">3 / 10</div>
+        <img src="Images/Product3.jpg" style="width:50%" alt="Stylish Trousers">
+        <div class="text">
+            Stylish Trousers<br>
+            <strong>£59.99</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">4 / 10</div>
+        <img src="Images/Product4.jpg" style="width:50%" alt="Coat Wool Twill Dark Blue">
+        <div class="text">
+            Coat Wool Twill Dark Blue<br>
+            <strong>£89.99</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">5 / 10</div>
+        <img src="Images/Product5.jpg" style="width:50%" alt="Casual Shirt Multi Colour">
+        <div class="text">
+            Casual Shirt Multi Colour<br>
+            <strong>£40.00</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">6 / 10</div>
+        <img src="Images/Product6.jpg" style="width:50%" alt="Casual Shirt Dark Grey">
+        <div class="text">
+            Casual Shirt Dark Grey<br>
+            <strong>£42.00</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">7 / 10</div>
+        <img src="Images/Product7.jpg" style="width:50%" alt="Casual T-Shirt Black and White">
+        <div class="text">
+            Casual T-Shirt Black and White<br>
+            <strong>£30.00</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">8 / 10</div>
+        <img src="Images/Product8.jpg" style="width:50%" alt="Casual T-Shirt Black">
+        <div class="text">
+            Casual T-Shirt Black<br>
+            <strong>£30.00</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">9 / 10</div>
+        <img src="Images/Product9.jpg" style="width:50%" alt="Jumper Beige">
+        <div class="text">
+            Jumper Beige<br>
+            <strong>£80.00</strong>
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">10 / 10</div>
+        <img src="Images/Product10.jpg" style="width:50%" alt="Jeans Faded Blue">
+        <div class="text">
+            Jeans Faded Blue<br>
+            <strong>£59.99</strong>
+        </div>
+    </div>
+
+    <!-- Navigation buttons -->
+    <a class="prev" onclick="plusSlides(-1)">back</a>
+    <a class="next" onclick="plusSlides(1)">forward</a>
+
+</div>
+<script>let slideIndex = 1;
+showSlides(slideIndex);
+// Next/previous controls
+function plusSlides(n) {
+showSlides(slideIndex += n);
+}
+// Thumbnail image controls
+function currentSlide(n) {
+showSlides(slideIndex = n);
+}
+function showSlides(n) {
+let i;
+let slides = document.getElementsByClassName("mySlides");
+let dots = document.getElementsByClassName("dot");
+if (n > slides.length) {slideIndex = 1}
+if (n < 1) {slideIndex = slides.length}
+for (i = 0; i < slides.length; i++) {
+slides[i].style.display = "none";
+}
+for (i = 0; i < dots.length; i++) {
+dots[i].className = dots[i].className.replace(" active", "");
+}
+slides[slideIndex-1].style.display = "inline-block";
+dots[slideIndex-1].className += " active";
+}</script>
+
+
+
+
+
+
+
+
